@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sửa xe gần nhất - KaKa Trần Gia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#EA580C', // Orange-600 (Safety Orange)
+              secondary: '#111827', // Gray-900 (Gunmetal)
+              metallic: '#F3F4F6', // Gray-100 (Steel)
+              surface: '#FFFFFF',
+            },
+            fontFamily: {
+              sans: ['Inter', 'system-ui', 'sans-serif'],
+            },
+            animation: {
+              'spin-slow': 'spin 8s linear infinite',
+              'ping-slow': 'ping 2s cubic-bezier(0, 0, 0.2, 1) infinite',
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.32.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-gray-100 text-gray-900 flex flex-col min-h-screen font-sans">
+    <div id="root" class="flex-grow max-w-md mx-auto w-full bg-white min-h-screen shadow-2xl relative"></div>
+    <footer class="bg-gray-900 text-gray-400 text-center py-4 text-xs z-30 relative max-w-md mx-auto w-full">
+      <p>&copy; 2024 Sửa xe gần nhất. Bản quyền thuộc về <span class="text-primary font-bold">KaKa Trần Gia</span>.</p>
+    </footer>
+  </body>
+</html>

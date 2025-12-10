@@ -1,0 +1,7 @@
+{
+  "name": "Sửa xe gần nhất",
+  "description": "Ứng dụng tìm kiếm thợ sửa xe gần nhất, đặt lịch hẹn và mua bán phụ tùng.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
